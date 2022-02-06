@@ -7,7 +7,7 @@ $schema: Scene
       标题: 课程目录标题
       章节:
       - 标题: 第一章：心理学的本质
-        路径: Ch1-intro-psy
+        路径: Chapter_1._The_Nature_of_Psychology_xinlixuebenzhi
         简述: |
           什么是心理学？一起来看看吧！
       - 标题: 第二章：
