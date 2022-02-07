@@ -2,7 +2,15 @@ $schema: Dialog
 
 对话:
   标题: 对话标题
-
+  大纲列表: 
+    - 标题: 1. 新生婴儿的能力
+      等级: 1 
+    - 标题: 2. 皮亚杰理论
+      等级: 1
+    - 标题: 3. 发展心理学中的人格与社交发展
+      等级: 1
+    - 标题: 4. 自我概念
+      等级: 1
   人物列表:
     - 姓名: 文博  #第一个人物昵称
       地址: https://static.cleword.cn/uploads/6267e5ee/uqoUAPH5t2wRmalE7oc23.webp.jpg
@@ -30,13 +38,15 @@ $schema: Dialog
         - 本章的总结如下图：
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/Wz6VdVuybZz1ET4Z9HWCY.webp.png
+        地址: https://static.cleword.cn/uploads/6267e5ee/ARxgXJukgNBEK7PistQzu.webp.png
 
     - 发言:  
        谁: UICer
        说: 
        - 收到。
-
+    - 大纲:  
+        标题: 1. 新生婴儿的能力
+        等级: 1 
     - 发言:  
         谁: 文博
         说: 
@@ -57,6 +67,9 @@ $schema: Dialog
         - 是的，区别于一些出生就独立应对生活的动物，人类幼崽的很多能力是要脱离母亲身体完成的。
         - 恭喜你完成了第一部分的学习。
     - 撒花:
+    - 大纲:  
+        标题: 2. 皮亚杰理论
+        等级: 1 
     - 发言:
         谁: 文博
         说:
@@ -93,7 +106,6 @@ $schema: Dialog
         谁: 文博
         说: 
         - 恭喜！
-    - 撒花:
     - 发言: 
         谁: 文博
         说:
@@ -109,7 +121,6 @@ $schema: Dialog
         - 同时，这个阶段的儿童开始会用守恒概念思考问题，将一杯水换到另一个不同形状杯子里，前后两杯水是一样多的。 
         - 4.形式运算阶段 The Formal Operational Stage （11岁以上） 
         - 该阶段的孩子可以把形式与内容区分开，具有抽象思考与命题运算能力，还会考虑关心自己的未来。
-
     - 发言:  
         谁: UICer
         说: 
@@ -130,7 +141,6 @@ $schema: Dialog
         谁: 文博
         说: 
         - good！
-    - 撒花:
     - 发言:
         谁: 文博 
         说: 
@@ -208,10 +218,13 @@ $schema: Dialog
         说:
         - 可以这样说。恭喜呀，你学完了第二部分。
     - 撒花:
+    - 大纲:  
+        标题: 3. 发展心理学中的人格与社交发展
+        等级: 1 
     - 发言:
         谁: 文博
         说: 
-        - 我们来看看第三部分，发展心理学中的人格与社交发展（Personality and Social Development）。这里一共有五点。
+        - 我们来看看第三节，发展心理学中的人格与社交发展（Personality and Social Development）。这里一共有五点。
         - 一、性情 Temperament与生俱来，并受遗传性状与环境的影响而表现出连续性或非连续性。
         - 二、早期社交行为 Early social behavior
         - 婴儿可以做出能加强亲子关系的微笑等积极行为，在7-9月大时会出现陌生人焦虑感（Stranger anxiety），分离焦虑感（Separation anxiety）在14-18月大时达到高峰。
@@ -240,6 +253,9 @@ $schema: Dialog
         说:
         - 恭喜呀，第三部分已经学习一大半了～我们还有最后两个概念。
     - 撒花:
+    - 大纲:  
+        标题: 4. 自我概念
+        等级: 1 
     - 发言:
         谁: 文博
         说: 
