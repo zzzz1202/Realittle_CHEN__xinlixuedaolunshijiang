@@ -2,7 +2,12 @@ $schema: Dialog
 
 对话:
   标题: 对话标题
-
+  大纲列表: 
+    - 标题: 1. 心理学定义
+      等级: 1 
+    - 标题: 2. 心理学历史
+      等级: 1
+    
   人物列表:
     - 姓名: 文博  #第一个人物昵称
       地址: https://static.cleword.cn/uploads/6267e5ee/uqoUAPH5t2wRmalE7oc23.webp.jpg
@@ -38,6 +43,9 @@ $schema: Dialog
           - 以下是本章主要内容的思维导图。
     - 图片:
         地址: https://static.cleword.cn/uploads/6267e5ee/YzmsixNflJjj9NLv_cHb5.webp.png
+    - 大纲:  
+        标题: 1. 心理学定义
+        等级: 1 
     - 发言:
         谁: 文博
         说:
@@ -239,6 +247,7 @@ $schema: Dialog
         说:
           - 这就是第二节的全部内容！
     - 撒花: 
+  
     - 发言:
         谁: UICer
         说:  
