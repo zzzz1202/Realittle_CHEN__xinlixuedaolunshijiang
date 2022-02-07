@@ -9,7 +9,7 @@ $schema: Dialog
       等级: 1
     - 标题: 3. 发展心理学中的人格与社交发展
       等级: 1
-    - 标题: 4. 青少年时期发展
+    - 标题: 4. 自我概念
       等级: 1
   人物列表:
     - 姓名: 文博  #第一个人物昵称
@@ -50,13 +50,7 @@ $schema: Dialog
     - 发言:  
         谁: 文博
         说: 
-        - 第3章介绍的是发展心理学，主要对象是儿童，那么我们先从新生婴儿的能力开始讲起。
-    - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/mJJ8ka_TBpdkIEvP-PDKa.webp.png
-    - 发言:  
-        谁: 文博
-        说: 
-        - 新生婴儿的能力主要有以下四个方面：
+        - 第3章介绍的是发展心理学，主要对象是儿童，那么我们先从新生婴儿的能力开始讲起。新生婴儿的能力主要有以下四个方面：
         - 1.视力（Vision）：新生儿的视力较差，到2岁左右时发育至正常成人视力，更注意物体全貌、整体，并带有对面部特征的喜好（facial preference）。
         - 2.听力（Hearing）：新生儿可对声音作出反应并更偏好母亲的声音，约6个月大时可分辨出表示赞同和反对的语调（voice intonations）。
         - 3.味觉与嗅觉（Taste& smell）：出生不久后便能分辨出不同味道。
@@ -82,7 +76,7 @@ $schema: Dialog
         - 对新生婴儿的能力有了大概的了解后，接下来我们来看看本章的一大重点——皮亚杰理论（Piaget’s Stage Theory）
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/vQej2sYcOOmm8V3ccII2Q.webp.png
+        地址: https://static.cleword.cn/uploads/6267e5ee/vOjf8nBR_KhXFMkWnl3jt.webp.png
     - 发言:
         谁: 文博
         说:  
@@ -230,13 +224,7 @@ $schema: Dialog
     - 发言:
         谁: 文博
         说: 
-        - 我们来看看第三节，发展心理学中的人格与社交发展（Personality and Social Development）。
-    - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/SK5kKN0Wxxd0gvD_wk_m8.webp.png
-    - 发言:
-        谁: 文博
-        说: 
-        - 这里一共有五点。
+        - 我们来看看第三节，发展心理学中的人格与社交发展（Personality and Social Development）。这里一共有五点。
         - 一、性情 Temperament与生俱来，并受遗传性状与环境的影响而表现出连续性或非连续性。
         - 二、早期社交行为 Early social behavior
         - 婴儿可以做出能加强亲子关系的微笑等积极行为，在7-9月大时会出现陌生人焦虑感（Stranger anxiety），分离焦虑感（Separation anxiety）在14-18月大时达到高峰。
@@ -264,7 +252,10 @@ $schema: Dialog
         谁: 文博
         说:
         - 恭喜呀，第三部分已经学习一大半了～我们还有最后两个概念。
-
+    - 撒花:
+    - 大纲:  
+        标题: 4. 自我概念
+        等级: 1 
     - 发言:
         谁: 文博
         说: 
@@ -272,6 +263,7 @@ $schema: Dialog
         - 从普遍积极的自我感觉发展成为更复杂、长久且特定的能力与特点。自我概念指我们如何评价和感受自己，是一个人心理成熟的关键标志。
         - 五、自尊 Self-esteem
         - 更广泛的社会、文化背景下，与他人互动的社会主体的自我意识，关注与他人的互动中他人自己的评价。
+
     - 发言: 
         谁: UICer
         说: 
@@ -281,19 +273,7 @@ $schema: Dialog
         谁: 文博
         说:
           - 嗯嗯，第三部分就是这样。
-    - 撒花:
-    - 大纲:  
-        标题: 4. 青少年时期发展
-        等级: 1 
-    - 发言:
-        谁: 文博
-        说:
           - 以上的内容都基本围绕孩子的童年时期展开，最后，我们展开孩子的青少年时期发展（Adolescent Development）来聊一聊吧。
-    - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/N9WD6womXSjZW45sL1-b6.webp.png
-    - 发言:
-        谁: 文博
-        说:          
           - 1.青年期（Adolescence） 从儿童到成人的过渡时期。
           - 2.性发育（Sexual Development）
             青春期（Puberty）：性发育成熟的时期。
