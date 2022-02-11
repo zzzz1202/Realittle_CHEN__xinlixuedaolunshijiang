@@ -52,7 +52,7 @@ $schema: Dialog
         说: 
         - 第3章介绍的是发展心理学，主要对象是儿童，那么我们先从新生婴儿的能力开始讲起。新生婴儿的能力主要有以下四个方面：
     - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/JJ62bPLBhFd8otvwtO0HF.webp.png
+        地址: https://static.cleword.cn/uploads/6267e5ee/cGeMiB8O4NPFnJ2lnAA0k.webp.png
     - 发言:  
         谁: 文博
         说: 
@@ -97,7 +97,7 @@ $schema: Dialog
         - 对新生婴儿的能力有了大概的了解后，接下来我们来看看本章的一大重点——皮亚杰理论（Piaget’s Stage Theory）
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/QE5mrpz4CxrdDa73UFOpC.webp.png
+        地址: 
     - 发言:
         谁: 文博
         说:  
@@ -409,20 +409,9 @@ $schema: Dialog
         说: 
         - 好耶！
     - 撒花: 
-    
-    - 发言:
+    - 发言: 
         谁: 文博
         说:
-        - 趁热打铁，来做几道练习题吧～
-
-
-
-
-
-    - 发言:
-        谁: 文博
-        说:
-        - 考试结果如何？记得多多复习哦
         - 总之这一章的学习，到这里就结束啦！
         - 我们下节课见～
         庆祝: 
