@@ -51,7 +51,12 @@ $schema: Dialog
         谁: 文博
         说: 
         - 第3章介绍的是发展心理学，主要对象是儿童，那么我们先从新生婴儿的能力开始讲起。新生婴儿的能力主要有以下四个方面：
-        - 1.视力（Vision）：新生儿的视力较差，到2岁左右时发育至正常成人视力，更注意物体全貌、整体，并带有对面部特征的喜好（facial preference）。
+    - 图片:
+        地址: https://static.cleword.cn/uploads/6267e5ee/JJ62bPLBhFd8otvwtO0HF.webp.png
+    - 发言:  
+        谁: 文博
+        说: 
+        -  1.视力（Vision）：新生儿的视力较差，到2岁左右时发育至正常成人视力，更注意物体全貌、整体，并带有对面部特征的喜好（facial preference）。
         - 2.听力（Hearing）：新生儿可对声音作出反应并更偏好母亲的声音，约6个月大时可分辨出表示赞同和反对的语调（voice intonations）。
         - 3.味觉与嗅觉（Taste& smell）：出生不久后便能分辨出不同味道。
         - 4.学习与记忆（Learning& memory）：新生儿可学习简单的反应，在3个月大时可展现出很好的记忆力。
@@ -92,7 +97,7 @@ $schema: Dialog
         - 对新生婴儿的能力有了大概的了解后，接下来我们来看看本章的一大重点——皮亚杰理论（Piaget’s Stage Theory）
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/vOjf8nBR_KhXFMkWnl3jt.webp.png
+        地址: https://static.cleword.cn/uploads/6267e5ee/QE5mrpz4CxrdDa73UFOpC.webp.png
     - 发言:
         谁: 文博
         说:  
@@ -146,7 +151,7 @@ $schema: Dialog
         谁: 文博
         说: 
         - 没错，是这样的。
-        - 课程已经进行一半了，我要提醒你一下，结束后会有一个小考试，你可以看看自己掌握情况如何～
+        - 课程已经进行一半了。
 
     - 发言:  
         谁: UICer
@@ -300,7 +305,7 @@ $schema: Dialog
         答案: [C]  # 答案和选项标记要完全一致
         解析: |
             心智理论是说，“我思考别人思考我或者其他人。”因此在这里John符合心智理论的描述。
-            
+
     - 问卷:
         类型: 单选
         标题: 在科尔伯格的理论中，处于___级别的道德评判____道德准则的人会制定抽象的伦理原则。
@@ -324,6 +329,11 @@ $schema: Dialog
         谁: 文博
         说: 
         - 我们来看看第三节，发展心理学中的人格与社交发展（Personality and Social Development）。这里一共有五点。
+    - 图片:
+        地址: https://static.cleword.cn/uploads/6267e5ee/A6Z6dggm0SYSGPkbxIkeI.webp.png
+    - 发言:
+        谁: 文博
+        说: 
         - 一、性情 Temperament与生俱来，并受遗传性状与环境的影响而表现出连续性或非连续性。
         - 二、早期社交行为 Early social behavior
         - 婴儿可以做出能加强亲子关系的微笑等积极行为，在7-9月大时会出现陌生人焦虑感（Stranger anxiety），分离焦虑感（Separation anxiety）在14-18月大时达到高峰。
@@ -359,6 +369,11 @@ $schema: Dialog
         谁: 文博
         说: 
         - 四、自我概念 Self-concept
+    - 图片:
+        地址: https://static.cleword.cn/uploads/6267e5ee/Ixb8vPnKm7EJy8cEs1sfd.webp.png
+    - 发言:
+        谁: 文博
+        说: 
         - 从普遍积极的自我感觉发展成为更复杂、长久且特定的能力与特点。自我概念指我们如何评价和感受自己，是一个人心理成熟的关键标志。
         - 五、自尊 Self-esteem
         - 更广泛的社会、文化背景下，与他人互动的社会主体的自我意识，关注与他人的互动中他人自己的评价。
