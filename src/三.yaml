@@ -369,11 +369,6 @@ $schema: Dialog
         谁: 文博
         说: 
         - 四、自我概念 Self-concept
-    - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/Ixb8vPnKm7EJy8cEs1sfd.webp.png
-    - 发言:
-        谁: 文博
-        说: 
         - 从普遍积极的自我感觉发展成为更复杂、长久且特定的能力与特点。自我概念指我们如何评价和感受自己，是一个人心理成熟的关键标志。
         - 五、自尊 Self-esteem
         - 更广泛的社会、文化背景下，与他人互动的社会主体的自我意识，关注与他人的互动中他人自己的评价。
@@ -388,6 +383,12 @@ $schema: Dialog
         说:
           - 嗯嗯，第三部分就是这样。
           - 以上的内容都基本围绕孩子的童年时期展开，最后，我们展开孩子的青少年时期发展（Adolescent Development）来聊一聊吧。
+    - 图片:
+        地址: https://static.cleword.cn/uploads/6267e5ee/Ixb8vPnKm7EJy8cEs1sfd.webp.png
+
+    - 发言:
+        谁: 文博
+        说: 
           - 1.青年期（Adolescence） 从儿童到成人的过渡时期。
           - 2.性发育（Sexual Development）
             青春期（Puberty）：性发育成熟的时期。
