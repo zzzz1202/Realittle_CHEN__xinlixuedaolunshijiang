@@ -13,7 +13,7 @@ $schema: Dialog
       等级: 1
   人物列表:
     - 姓名: 文博  #第一个人物昵称
-      地址: https://static.cleword.cn/uploads/6267e5ee/Y45_DFz0XTrcL_qX1Lvu4.webp.png
+      地址: https://static.cleword.cn/uploads/6267e5ee/uqoUAPH5t2wRmalE7oc23.webp.jpg
                 #图片可以通过上方工具栏的图片功能上传
     - 姓名: UICer  #第二个人物昵称
       方向: right   #定位该人物为右侧弹出
@@ -36,7 +36,7 @@ $schema: Dialog
         说:
         - 先来看看这章课程的思维导图吧。
     - 图片:
-        地址: https://static.cleword.cn/uploads/6267e5ee/jYVXtrwoQNIYHXi7m-5p5.webp.png
+        地址: https://static.cleword.cn/uploads/6267e5ee/Y45_DFz0XTrcL_qX1Lvu4.webp.png
     - 大纲:  
         标题: 1. 他人在场
         等级: 1  
