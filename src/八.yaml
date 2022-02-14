@@ -14,7 +14,7 @@ $schema: Dialog
 
   人物列表:
     - 姓名: 文博  #第一个人物昵称
-      地址: https://static.cleword.cn/uploads/6267e5ee/uqoUAPH5t2wRmalE7oc23.webp.jpg
+      地址: https://static.cleword.cn/uploads/6267e5ee/9LzV6B4O826DjPLn2N0ee.webp.png
                 #图片可以通过上方工具栏的图片功能上传
     - 姓名: UICer  #第二个人物昵称
       方向: right   #定位该人物为右侧弹出
