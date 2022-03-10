@@ -386,4 +386,4 @@ $schema: Dialog
         说:  
           - 拜拜！ 
 
-    - 调用: main.yaml
+    - 调用: 目录
