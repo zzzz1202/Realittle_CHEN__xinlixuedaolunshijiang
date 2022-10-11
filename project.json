@@ -1,7 +1,7 @@
 {
   "name": "《心理学导论十讲》",
   "description": "心理学导论十讲，为你搭建心理学知识体系。",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "main": "main",
   "input": "src",
   "output": "out",
